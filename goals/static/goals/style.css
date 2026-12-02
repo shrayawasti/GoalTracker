@@ -1,0 +1,7 @@
+body { margin: 0; background: #faf9f6; color: #232d29; font: 1rem/1.5 system-ui, sans-serif; }
+main { max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+label { display: block; }
+input, button { box-sizing: border-box; max-width: 100%; padding: .5rem .75rem; font: inherit; }
+button { cursor: pointer; }
+li { margin: .75rem 0; overflow-wrap: anywhere; }
